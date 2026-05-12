@@ -1,16 +1,109 @@
-# React + Vite
+# Notes App React
+A clean and responsive Notes Application built using React and Vite.  
+This project allows users to create, manage, and organize notes with a simple and modern user interface.
+---
+## 🚀 Live Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+https://akhil9982.github.io/notes-app-react/
+---
+## 📌 Features
+- Create Notes
+- Delete Notes
+- Responsive UI Design
+- Component-Based Architecture
+- Fast Development with Vite
+- Clean and Minimal Interface
+- Real-Time UI Updates using React State
+---
+## 🛠️ Tech Stack
+- React.js
+- Vite
+- JavaScript
+- CSS3
+- HTML5
+---
+## 📂 Folder Structure
+```bash
+notes-app-react/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
 
-Currently, two official plugins are available:
+⸻
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⚙️ Installation
 
-## React Compiler
+Clone the repository:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+git clone https://github.com/Akhil9982/notes-app-react.git
 
-## Expanding the ESLint configuration
+Navigate to the project folder:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+cd notes-app-react
+
+Install dependencies:
+
+npm install
+
+Run the development server:
+
+npm run dev
+
+⸻
+
+📦 Build for Production
+
+npm run build
+
+Preview production build:
+
+npm run preview
+
+⸻
+
+🌐 Deployment
+
+This project can be deployed using:
+
+* GitHub Pages
+* Vercel
+* Netlify
+
+⸻
+
+🎯 Learning Objectives
+
+This project was built to practice:
+
+* React fundamentals
+* State management using hooks
+* Component-based architecture
+* Event handling
+* Dynamic rendering
+* Frontend project structuring
+
+⸻
+
+👨‍💻 Author
+
+Akhil Battula
+
+GitHub: https://github.com/Akhil9982
+
+LinkedIn: https://www.linkedin.com/in/akhilbattula/
+
+⸻
+
+📄 License
+
+This project is licensed under the MIT License.
